@@ -3,60 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maze Glass Puzzle — Trace your path</title>
-<meta name="description" content="Maze Glass Puzzle is a calming, focus-friendly maze game with 500 hand-tuned levels, glass UI, and a global leaderboard. Free on iOS.">
-<meta name="apple-itunes-app" content="app-id=6769779804">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Maze Glass Puzzle">
-<meta name="format-detection" content="telephone=no">
-<meta name="theme-color" content="#0c2530">
-<link rel="apple-touch-icon" sizes="180x180" href="/maze-glass/apple-touch-icon.png">
+<title>Maze Glass - Privacy and support</title>
+<meta name="description" content="Privacy Policy, Terms and Support for Maze Glass. A trace-the-path maze puzzle.">
+<link rel="canonical" href="https://privacy.taoufikjabbari.dev/maze-glass/">
+<meta name="color-scheme" content="light dark">
 <style>
-  :root{ --ink:#e7f4f7; --cyan:#7defff; --teal:#0c2530; --teal2:#103542; --muted:#9aafb3; --line:#23404a; }
-  *{box-sizing:border-box} html,body{margin:0;padding:0}
-  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-       background:linear-gradient(180deg,var(--teal) 0%,var(--teal2) 100%);
-       color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh}
-  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 96px}
-  .badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#173848;
-         color:var(--cyan);font-size:12px;letter-spacing:1.5px;font-weight:600;text-transform:uppercase}
-  h1{font-size:42px;margin:16px 0 10px;letter-spacing:-0.6px;line-height:1.05}
-  .lede{color:var(--muted);font-size:18px;margin:0 0 28px;max-width:540px}
-  .cta{display:inline-flex;align-items:center;gap:8px;background:var(--cyan);color:var(--teal);
-       padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:48px 0}
-  .card{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:18px}
-  .card h3{margin:0 0 6px;font-size:15px;color:var(--cyan)}
-  .card p{margin:0;color:var(--muted);font-size:13px}
-  a{color:var(--cyan);text-decoration:none}
-  a:hover{text-decoration:underline}
-  footer{margin-top:48px;color:var(--muted);font-size:13px;text-align:center;border-top:1px solid var(--line);padding-top:24px}
-  .footer-links a{margin:0 8px}
+:root{--bg:#f6f7fb;--card:#fff;--ink:#0f172a;--muted:#5b6678;--line:#e2e8f0;--accent:#4f46e5}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1020;--card:#151b2e;--ink:#e8ecf5;--muted:#9aa6bd;--line:#26304a;--accent:#8b93ff}}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:560px;margin:0 auto;padding:32px 16px 64px}
+.wrap.wide{max-width:980px}
+h1{font-size:30px;line-height:1.15;margin:0 0 6px;letter-spacing:-.4px}
+.sub{color:var(--muted);margin:0}
+.top{margin:8px 0 24px}
+.crumb{margin:0 0 20px;font-size:14px}.crumb a{color:var(--muted);text-decoration:none}
+.hero{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.ic{border-radius:22px;border:1px solid var(--line);flex:none;background:var(--card)}
+.grid{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:1fr}
+@media (min-width:600px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{display:flex;align-items:center;gap:14px;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--ink);min-height:92px;transition:border-color .15s,transform .15s}
+.card:hover,.card:focus-visible{border-color:var(--accent);transform:translateY(-1px)}
+.card img{border-radius:15px;flex:none;border:1px solid var(--line)}
+.t{display:flex;flex-direction:column;min-width:0}.t b{font-size:17px}.t small{color:var(--muted);font-size:14px;line-height:1.35}
+.list{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.row{display:flex;justify-content:space-between;align-items:center;padding:16px;min-height:52px;color:var(--ink);text-decoration:none;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}.row:hover,.row:focus-visible{background:rgba(127,127,160,.1)}
+.row i{color:var(--muted);font-style:normal;font-size:22px}
+footer{margin-top:36px;color:var(--muted);font-size:14px;text-align:center}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <span class="badge">iOS · Free · No ads</span>
-  <h1>Maze Glass Puzzle</h1>
-  <p class="lede">A calming maze game with 500 hand-tuned levels and a worldwide leaderboard. Tracing the path is the goal — and the calm.</p>
-  <a class="cta" href="https://apps.apple.com/app/id6769779804" target="_blank" rel="noopener">Get it on the App Store →</a>
-
-  <div class="grid">
-    <div class="card"><h3>500 levels in 3 tiers</h3><p>Facile · Moyen · Difficile. Unlocks progressively as you complete.</p></div>
-    <div class="card"><h3>Glass UI</h3><p>Translucent walls, glow trail, Liquid Glass surfaces on iOS 26.</p></div>
-    <div class="card"><h3>Two control schemes</h3><p>Drag your finger through corridors, or tap the on-screen D-pad. Both work.</p></div>
-    <div class="card"><h3>Anonymous leaderboard</h3><p>Score = time + steps. Random name, country flag from your locale. No login.</p></div>
-    <div class="card"><h3>Sandbox</h3><p>Paint your own maze with walls + share it to the community.</p></div>
-    <div class="card"><h3>Made for focus</h3><p>No ads · no purchases · no notifications. Just the maze.</p></div>
-  </div>
-
-  <footer>
-    <div class="footer-links">
-      <a href="/maze-glass/privacy">Privacy</a> · <a href="/maze-glass/support">Support</a>
-    </div>
-    <p>© 2026 Taoufik Jabbari</p>
-  </footer>
-</div>
+<main class="wrap">
+  <p class="crumb"><a href="/">All apps</a></p>
+  <header class="hero"><img class="ic" src="/maze-glass/icon.png" width="96" height="96" alt="Maze Glass app icon"><div><h1>Maze Glass</h1><p class="sub">A trace-the-path maze puzzle</p></div></header>
+  <nav class="applinks list" aria-label="Maze Glass links"><a class="row" href="/maze-glass/privacy"><span>Privacy Policy</span><i aria-hidden="true">&rsaquo;</i></a><a class="row" href="/maze-glass/support"><span>Support</span><i aria-hidden="true">&rsaquo;</i></a><a class="row" href="/maze-glass/about"><span>About the app</span><i aria-hidden="true">&rsaquo;</i></a><a class="row" href="https://apps.apple.com/us/app/maze-glass-puzzle-game/id6769779804" rel="noopener"><span>View on the App Store</span><i aria-hidden="true">&rsaquo;</i></a></nav>
+  <footer>Contact: <a href="mailto:taoufik.leon.jabbari@gmail.com">taoufik.leon.jabbari@gmail.com</a><br>&copy; 2026 Taoufik Jabbari</footer>
+</main>
 </body>
 </html>
