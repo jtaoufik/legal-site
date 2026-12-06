@@ -31,6 +31,10 @@
   <url><loc>https://privacy.taoufikjabbari.dev/introva/privacy</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://privacy.taoufikjabbari.dev/introva/terms</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://privacy.taoufikjabbari.dev/introva/support</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://privacy.taoufikjabbari.dev/caratcrush</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://privacy.taoufikjabbari.dev/caratcrush/privacy</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://privacy.taoufikjabbari.dev/caratcrush/terms</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://privacy.taoufikjabbari.dev/caratcrush/support</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://privacy.taoufikjabbari.dev/ice-colony</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://privacy.taoufikjabbari.dev/ice-colony/privacy</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://privacy.taoufikjabbari.dev/ice-colony/terms</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
