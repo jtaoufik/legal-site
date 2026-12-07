@@ -26,7 +26,7 @@
 <div class="wrap">
   <p class="crumb"><a href="/">Apps</a> · <a href="/iq-rank/">IQ Rank</a> · Privacy</p>
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective 6 December 2026</p>
+  <p class="updated">Effective 7 December 2026</p>
   <p>IQ Rank (the "App") is published by Taoufik Jabbari ("we", "us"). This policy explains what data the App uses, why, who receives it and the choices you have.</p>
   <div class="callout"><strong>Quick summary:</strong> you sign in with Apple or Google so that each person has one place on the ranking. You give a first name, a last name, a birthdate and a country. The ranking shows your name the way you choose (full name, last name hidden, or anonymous), your age, your flag, your estimated IQ, your time and the date. Your birthdate is never shown. There are no ads and no tracking across other apps.</div>
   <h2>1. What the App uses</h2>
@@ -37,26 +37,35 @@
     <li><strong>Results</strong>: your estimated IQ, its range, your per-family profile, your time and the date.</li>
     <li><strong>Reports</strong>: if you report a name or suspected cheating, we store the report with your account.</li>
     <li><strong>Purchases</strong>: Apple handles payment; we never see your card. The App sends the signed Apple transaction to our server so it can count your attempts.</li>
-    <li><strong>Analytics and crashes</strong>: Google Firebase Analytics receives anonymous usage events (for example a test started or a result viewed, never your answers) and Firebase Crashlytics receives crash diagnostics. TestFlight and simulator use is excluded.</li>
+    <li><strong>Analytics and performance</strong>: Google Firebase Analytics receives usage events with an app instance identifier (for example a test started or a result viewed, never your answers), and Firebase Performance Monitoring receives timing data such as how long screens and network calls take. Both run only in the App Store version, never in TestFlight or the simulator.</li>
+    <li><strong>Crashes</strong>: Firebase Crashlytics receives crash diagnostics (device model, system version, the code that failed) from every version of the App.</li>
+    <li><strong>Notifications</strong>: if you allow notifications, Firebase Cloud Messaging gives the App a push token that we store with your account, only to tell you when your exclusive test is ready. You can turn notifications off in iOS Settings at any time.</li>
+    <li><strong>Settings from our servers</strong>: Firebase Remote Config sends the App a few display settings (for example the wording of a line). It receives no personal data beyond what Firebase needs to deliver them.</li>
   </ul>
   <h2>2. What is public</h2>
   <p>If you are 13 or older, your best result appears on the world, country and age rankings with: your name as you chose to show it, your age, your country flag, your estimated IQ, your time taken and the date. You can switch to "Anonymous" at any time in Settings. Results from anyone under 13 are never listed.</p>
   <h2>3. Who receives it</h2>
   <ul>
     <li>Our server on Hetzner (Germany), which stores your profile, answers and results.</li>
-    <li>Google Firebase (Authentication, Analytics, Crashlytics), under Google's terms.</li>
+    <li>Google Firebase (Authentication, Analytics, Performance Monitoring, Crashlytics, Cloud Messaging, Remote Config), under Google's terms.</li>
     <li>Apple, for purchases.</li>
   </ul>
   <p>We do not sell your data and there are no ads.</p>
-  <h2>4. Your choices</h2>
+  <h2>4. How long we keep it</h2>
+  <ul>
+    <li>Your profile, answers, results, purchases records and reports are kept while your account exists, and deleted when you delete your account.</li>
+    <li>Server logs (requests and errors, without your answers) are kept only as long as needed to run and secure the service, then rotated out.</li>
+    <li>Firebase keeps analytics events for up to 14 months and crash reports for up to 90 days, under Google's retention rules.</li>
+  </ul>
+  <h2>5. Your choices</h2>
   <ul>
     <li>Change your name, birthdate, flag or how you appear in Settings.</li>
     <li>Delete your account in Settings: your profile, answers, results and ranking entries are deleted from our server and your sign-in is removed.</li>
   </ul>
   <p>Under the GDPR and similar laws you can access, correct or delete your data and object to its processing. Write to <a href="mailto:taoufik.leon.jabbari@gmail.com">taoufik.leon.jabbari@gmail.com</a>. You can also complain to your data protection authority.</p>
-  <h2>5. Children</h2>
+  <h2>6. Children</h2>
   <p>People under 13 may take the test but are never listed on any ranking. If you believe a child has given us data, write to us and we will delete it.</p>
-  <h2>6. Changes</h2>
+  <h2>7. Changes</h2>
   <p>We will post any change on this page with a new effective date.</p>
   <footer><p>© 2026 Taoufik Jabbari · <a href="mailto:taoufik.leon.jabbari@gmail.com">taoufik.leon.jabbari@gmail.com</a></p></footer>
 </div>
