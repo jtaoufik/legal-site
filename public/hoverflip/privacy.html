@@ -33,7 +33,7 @@
   <h1>Privacy Policy</h1>
   <p class="updated">Last updated: 11 December 2026</p>
   <p>Hoverflip (the "App") is an offline one-touch stunt game for iPhone and Android published by Taoufik Jabbari ("we", "us"). This policy says what data the App collects, who receives it, how long we keep it and how you can delete it.</p>
-  <div class="callout"><strong>Quick summary:</strong> there is no account and no sign-in. Your progress stays on your device. The App has no analytics or tracking SDK of our own. Adverts are served by Appodeal and the advertising networks it works with; where the law requires consent, Appodeal's consent manager asks you first. On iPhone, your advertising identifier (IDFA) is shared only if you allow tracking when iOS asks. One optional in-app purchase, "Remove Ads", is handled by Apple or Google Play: we never see your card.</div>
+  <div class="callout"><strong>Quick summary:</strong> there is no account and no sign-in. Your progress stays on your device. The App has no analytics or tracking SDK of our own; if it crashes, an anonymous crash report goes to Firebase Crashlytics so we can fix it. Adverts are served by Appodeal and the advertising networks it works with; where the law requires consent, Appodeal's consent manager asks you first. On iPhone, your advertising identifier (IDFA) is shared only if you allow tracking when iOS asks. One optional in-app purchase, "Remove Ads", is handled by Apple or Google Play: we never see your card.</div>
 
   <h2>1. What we collect</h2>
   <ul>
@@ -41,9 +41,10 @@
     <li><strong>Progress:</strong> your levels, scores and settings are stored on your device only. We cannot see them. They are removed when you uninstall the App.</li>
     <li><strong>Purchases:</strong> the "Remove Ads" purchase is processed by Apple (App Store) or Google (Google Play). Your card and billing details never reach us. The App checks with the store whether the purchase is active so it can stop showing adverts, and you can restore it with Restore Purchases.</li>
     <li><strong>App configuration:</strong> the App asks our own server which advertising settings to use. The request contains the App name, platform and App version, plus the IP address any request carries. No identifier or account data is sent.</li>
+    <li><strong>Crash reports:</strong> if the App crashes, Firebase Crashlytics (Google) receives an anonymous crash report: the code location of the crash, the device model, the iOS or Android version, the App version and a random installation identifier. It contains no name, email, advertising identifier or location, and is used only to fix bugs. Firebase Analytics is turned off.</li>
     <li><strong>Advertising data:</strong> the App shows adverts served by Appodeal, a mediation service that runs an auction between advertising networks. Appodeal and the networks taking part may receive technical data such as your IP address (from which they may infer an approximate location), device and operating system information, your consent choices, what you did with each advert (shown, clicked, watched), and, on iPhone, your advertising identifier (IDFA) only if you allow tracking when iOS asks. On Android they may receive the Google advertising ID unless you have reset or disabled it in your device settings.</li>
   </ul>
-  <p><strong>Not collected by us:</strong> your name, email address, phone number, GPS location, contacts, photos, microphone, health data or browsing history. The App has no analytics SDK of our own and no crash-reporting account tied to you.</p>
+  <p><strong>Not collected by us:</strong> your name, email address, phone number, GPS location, contacts, photos, microphone, health data or browsing history. The App has no analytics SDK of our own, and crash reports are not tied to you.</p>
 
   <h2>2. Advertising, consent and tracking</h2>
   <p>Hoverflip is free and shows adverts, with a one-time "Remove Ads" purchase to turn them off. Adverts are served by <a href="https://appodeal.com/privacy-policy" target="_blank" rel="noopener">Appodeal</a> and its partner networks, which may include AppLovin, Unity Ads, Mintegral, Liftoff (Vungle), ironSource, InMobi, BidMachine, BIGO Ads and Digital Turbine (DT Exchange). Consent is collected with Appodeal's consent manager (Stack Consent Manager). Where the law requires it (for example the European Economic Area, the United Kingdom, Switzerland and some US states), the form appears before any advert is requested, and adverts are served only as your choice allows. You can use the whole App if you refuse.</p>
@@ -56,6 +57,7 @@
   <ul>
     <li><strong>On your device:</strong> your progress and settings.</li>
     <li><strong>Our server:</strong> the App configuration requests are served by our own server, rented from Hetzner in the European Union.</li>
+    <li><strong>Crash reports:</strong> stored by Google (Firebase Crashlytics) for 90 days, under <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google's Firebase privacy terms</a>.</li>
     <li><strong>Advertising partners:</strong> data received by Appodeal and its partner networks is processed under their own policies and may be processed outside your country, including in the United States.</li>
   </ul>
 
