@@ -31,15 +31,16 @@
 <div class="wrap">
   <p class="crumb"><a href="/">Apps</a> · <a href="/caratcrush/">CaratCrush</a> · Privacy Policy</p>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated 6 December 2026</p>
+  <p class="updated">Last updated 12 December 2026</p>
   <p>CaratCrush (the "App") is a gem match-3 puzzle game published by Taoufik Jabbari ("we", "us"). This policy says what data the App collects, who receives it, how long we keep it and how you can delete it.</p>
 
-  <div class="callout"><strong>Quick summary:</strong> there is no account to create and no sign-in screen. The App silently signs you in with an anonymous Firebase identifier. Your progress is saved on your device only. There is no chat, no leaderboard and no player profile. Google Firebase measures how the App is used (Analytics and Performance) only if you allow it, reports crashes (Crashlytics) and can deliver push notifications (Cloud Messaging). Purchases go through Apple: we never see your card. Rewarded adverts you choose to watch and full-screen adverts between levels are served by Appodeal or Google AdMob, with your consent where the law requires it, and the iOS tracking question is asked before any advertising identifier is used. You can erase your data in the App under Settings &gt; Delete my data, or by email.</div>
+  <div class="callout"><strong>Quick summary:</strong> there is no account to create and no sign-in screen. The App silently signs you in with an anonymous Firebase identifier. Your game progress is saved on your device. A world and country leaderboard shows a player name, a level and a rank; our ranks server (in Germany) stores that player name, your highest level and your App Store country, linked to the anonymous identifier, until you delete it. There is no chat and no other free text. Google Firebase measures how the App is used (Analytics and Performance) only if you allow it, reports crashes (Crashlytics) and can deliver push notifications (Cloud Messaging). Purchases go through Apple: we never see your card. Rewarded adverts you choose to watch and full-screen adverts between levels are served by Appodeal or Google AdMob, with your consent where the law requires it, and the iOS tracking question is asked before any advertising identifier is used. You can erase your data in the App under Settings &gt; Delete my data, or by email.</div>
 
   <h2>1. What we collect</h2>
   <ul>
     <li><strong>Anonymous identifier:</strong> at first launch the App signs you in anonymously with Firebase Authentication. This creates a random user id that is not linked to your name, email or phone. Firebase also creates an installation id for the App on your device. We use them to run the App's Firebase services (notifications, crash reports and, with your consent, analytics).</li>
-    <li><strong>Gameplay data (Gameplay Content):</strong> your level reached, coins, Crowns, boosters, hearts, gem collection, daily rewards, settings and the list of your purchases and spends in the game. It is stored on your device only. We do not run a cloud save: uninstalling the App removes it, and a new phone starts again at level 1.</li>
+    <li><strong>Gameplay data (Gameplay Content):</strong> your level reached, coins, Crowns, boosters, hearts, gem collection, daily rewards, settings and the list of your purchases and spends in the game. It is stored on your device. We do not run a cloud save: uninstalling the App removes it, and a new phone starts again at level 1. Only your highest level reached is also sent to our ranks server (see "Leaderboard and player name").</li>
+    <li><strong>Leaderboard and player name (User Content, Gameplay Content):</strong> see the section "Leaderboard and player name" below. In short: a player name, your highest level and when you reached it, your App Store country, and any report you file, all linked to your anonymous identifier.</li>
     <li><strong>Usage data (Product Interaction):</strong> Google Analytics for Firebase events such as level started and ended (won or lost, moves, boosters used), tutorial completed, screen viewed, booster used, shop opened and offer shown, plus your level range (for example "11-50"), with technical context such as App version and OS version. It is used to balance the game and fix problems. Analytics is off until the consent choice in the App allows it, and it stays off if you refuse. It is not linked to your identifier.</li>
     <li><strong>Crash data and diagnostics:</strong> Firebase Crashlytics receives crash logs and performance measurements (device model, OS version, App version, state of the App at the time of the crash). With your analytics consent a crash report also carries your anonymous identifier so we can follow a crash you report; without it, crash reports stay unlinked.</li>
     <li><strong>Performance data:</strong> Firebase Performance Monitoring measures how fast the App starts and how screens render, with device model, OS version and App version. It is not linked to your identifier. Like Analytics, it is off until the consent choice in the App allows it.</li>
@@ -48,44 +49,61 @@
     <li><strong>Configuration request:</strong> when the App starts it asks our configuration server (fleet-ads, hosted by us in the European Union) which advertising network to use and how often to show ads and hearts. The request carries the App's bundle id and the region of your device (two letters, from your iOS language and region settings). It carries no advertising identifier, no Firebase identifier and no personal data, and we do not keep a profile from it.</li>
     <li><strong>Advertising data:</strong> the App shows rewarded adverts that you choose to watch and full-screen adverts between levels, served by Appodeal (a mediation service that runs an auction between advertising networks) or by Google AdMob. There are no banner adverts. The advertising provider and the networks taking part may receive your device's advertising identifier (IDFA) only if you allow tracking when iOS asks, plus technical data such as IP address, device type and what you did with each ad. If you buy No Ads, full-screen adverts are removed.</li>
   </ul>
-  <p><strong>Not collected:</strong> your name, email address, phone number, GPS or other device location (the App never asks for your location), contacts, photos, health data, browsing history, or any content you write, because there is no chat or free text in the App. Advertising partners may infer an approximate location (country or city) from your IP address, as described in section 2.</p>
+  <p><strong>Not collected:</strong> your real name, email address, phone number, GPS or other device location (the App never asks for your location), contacts, photos, health data or browsing history. The only text you can write is your player name and the reason of a report, as described below; there is no chat. Advertising partners may infer an approximate location (country or city) from your IP address, as described in section 2.</p>
 
   <h2>2. Advertising, consent and tracking</h2>
-  <p>The App uses Appodeal or Google AdMob (one at a time, chosen by our configuration server). Right after your first win, in the European Economic Area, the United Kingdom and Switzerland, a consent form is shown first: the Appodeal Stack Consent Manager when Appodeal serves ads, or Google's User Messaging Platform (UMP) when AdMob serves ads. Then iOS shows the App Tracking Transparency question. If you decline, no advertising provider receives the advertising identifier and you see non-personalised adverts; nothing else in the App changes. You can change the iOS answer in Settings &gt; Privacy &amp; Security &gt; Tracking, and your consent choices in the App under Settings &gt; Privacy Settings.</p>
+  <p>The App uses Appodeal or Google AdMob (one at a time, chosen by our configuration server). At first launch, before any advertising SDK starts, in the European Economic Area, the United Kingdom and Switzerland, a consent form is shown first: the Appodeal Stack Consent Manager when Appodeal serves ads, or Google's User Messaging Platform (UMP) when AdMob serves ads. Then iOS shows the App Tracking Transparency question. If you decline, no advertising provider receives the advertising identifier and you see non-personalised adverts; nothing else in the App changes. You can change the iOS answer in Settings &gt; Privacy &amp; Security &gt; Tracking, and your consent choices in the App under Settings &gt; Privacy Settings.</p>
 
-  <h2>3. Where it is stored</h2>
+  <h2 id="leaderboard">3. Leaderboard and player name</h2>
+  <p>CaratCrush has a world and country leaderboard. At first launch the App calls our ranks server and creates a player entry for your anonymous Firebase identifier. The server stores:</p>
+  <ul>
+    <li>your anonymous Firebase user id;</li>
+    <li>a player name, generated for you. You can change it in the App. Names are filtered, and we may reset a name that is offensive;</li>
+    <li>your highest level reached and when you reached it;</li>
+    <li>your country, taken from your App Store storefront (not from location services), used to rank you in your country;</li>
+    <li>reports you file against another player's name: your id, the reported player's id and name, and the reason you give;</li>
+    <li>a flag saying whether a player is banned.</li>
+  </ul>
+  <p><strong>What is shown publicly.</strong> Other players see on the in-app leaderboard your player name, your level and your rank (world and country). Nothing else is shown. Do not put personal information in your player name.</p>
+  <p><strong>Reports and moderation.</strong> Any player can report a name from the leaderboard. We review reports ourselves. We may reset an offensive name or ban a player; a banned player no longer appears on the leaderboard.</p>
+  <p><strong>How long we keep it.</strong> Until you delete it with Settings &gt; Delete my data, or ask us to by email. We do not delete players automatically after a period of inactivity. When you delete your data, your player entry (name, level, country, id) is removed from the server and from the leaderboard. A report you filed is kept for moderation but is no longer linked to you; a report about a name is kept with the name as it was reported.</p>
+  <p>We do not use this data for advertising, we do not sell it and we do not share it with anyone else. It is not used to track you.</p>
+
+  <h2>4. Where it is stored</h2>
   <ul>
     <li><strong>On your device:</strong> your save, settings and caches. They are removed when you uninstall the App.</li>
     <li><strong>Google Firebase:</strong> Authentication, Analytics, Crashlytics, Performance Monitoring and Cloud Messaging are operated by Google LLC, which may process data in the United States.</li>
+    <li><strong>Our ranks server:</strong> rented from Hetzner in Germany (European Union). It holds the leaderboard data described above.</li>
     <li><strong>Our configuration server:</strong> rented from Hetzner in the European Union. It answers the configuration request described above and holds no player data.</li>
   </ul>
 
-  <h2>4. Third parties</h2>
+  <h2>5. Third parties</h2>
   <p>We share data only with the services below, for the purposes stated. We do not sell your data.</p>
   <ul>
     <li><strong>Google</strong> (Firebase Authentication, Analytics, Crashlytics, Performance Monitoring, Cloud Messaging): see <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase's privacy notice</a>.</li>
     <li><strong>Appodeal:</strong> serves the adverts through its mediation, with networks such as AppLovin, Unity Ads, Mintegral, Liftoff (Vungle), ironSource, InMobi, BidMachine, BIGO Ads and Digital Turbine (DT Exchange). See the <a href="https://appodeal.com/privacy-policy/" rel="noopener">Appodeal privacy policy</a>.</li>
     <li><strong>Google AdMob:</strong> serves the adverts when the App uses it instead of Appodeal. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data from apps that use its services</a>.</li>
     <li><strong>Apple:</strong> the App Store, in-app purchases and push delivery. See <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's privacy policy</a>.</li>
-    <li><strong>Hetzner:</strong> hosts our configuration server.</li>
+    <li><strong>Hetzner:</strong> hosts our configuration server and our ranks server.</li>
+    <li><strong>Links:</strong> the App has a "More games" link that opens our developer page on the App Store. It sends no data from the App.</li>
   </ul>
 
-  <h2>5. Retention and deletion</h2>
-  <p>Your game data lives on your device, so you control it. To erase it, open Settings &gt; Delete my data in the App and confirm. The App then removes your push token and notification topics, deletes your Firebase anonymous user and installation id, cancels scheduled notifications and erases the save and settings on your device, then starts again from level 1 with a new anonymous identifier. Purchases already made cannot be refunded by deleting your data; refunds are handled by Apple. No Ads and the No Ads bundle belong to your Apple account, so they can be restored with Restore Purchases.</p>
-  <p>You can also ask us to delete your data by email (see Contact). Because the identifier is anonymous, the in-app button is the most reliable way. Analytics and crash data held by Google follow Google's retention settings for our Firebase project. The advertising networks keep ad data under their own policies.</p>
+  <h2>6. Retention and deletion</h2>
+  <p>Your game progress lives on your device. Your leaderboard entry lives on our ranks server. To erase both, open Settings &gt; Delete my data in the App and confirm. The App then deletes your player entry on our ranks server, removes your push token and notification topics, deletes your Firebase anonymous user and installation id, cancels scheduled notifications and erases the save and settings on your device, then starts again from level 1 with a new anonymous identifier. Purchases already made cannot be refunded by deleting your data; refunds are handled by Apple. No Ads and the No Ads bundle belong to your Apple account, so they can be restored with Restore Purchases.</p>
+  <p>You can also ask us to delete your data by email (see Contact). Because the identifier is anonymous, we cannot find your entry from an email alone, so the in-app button is the most reliable way; tell us your player name if you write. Analytics and crash data held by Google follow Google's retention settings for our Firebase project. The advertising networks keep ad data under their own policies.</p>
 
-  <h2>6. Children</h2>
+  <h2>7. Children</h2>
   <p>CaratCrush is not directed at children under 13 and we do not knowingly collect personal data from them. If you believe a child has given us data, contact us and we will delete it.</p>
 
-  <h2>7. Your rights</h2>
+  <h2>8. Your rights</h2>
   <p>Depending on where you live (for example under the GDPR), you can ask for access to, correction or deletion of the data linked to you, object to its processing, and complain to your data protection authority. Contact us at the address below.</p>
 
-  <h2>8. Changes to this policy</h2>
+  <h2>9. Changes to this policy</h2>
   <p>We may update this policy; the date at the top will change when we do.</p>
 
   <h2 id="ads-privacy-choices">Advertising, consent and your privacy choices</h2>
   <p>CaratCrush is free and shows ads in two forms: rewarded videos you choose to watch (for example to earn a heart) and full-screen ads between levels, which only start after level 15 and never appear after a failed level. There are no banner ads. Which network serves the ads is decided by our server and can change. The ad networks are Appodeal and its demand partners (such as AppLovin, Unity Ads, Mintegral, Liftoff, ironSource, InMobi, BidMachine, BIGO Ads and DT Exchange), and Google AdMob. Only one of them serves ads in a given session.</p>
-  <p><strong>Consent tool.</strong> The consent tool follows the network. When Appodeal serves ads, consent is collected with the Appodeal Stack Consent Manager. When Google AdMob serves ads, it is collected with Google's User Messaging Platform (UMP). Only one consent form is shown, and it is the one that belongs to the network serving you. It appears after your first win, before any ad is requested where the law requires it.</p>
+  <p><strong>Consent tool.</strong> The consent tool follows the network. When Appodeal serves ads, consent is collected with the Appodeal Stack Consent Manager. When Google AdMob serves ads, it is collected with Google's User Messaging Platform (UMP). Only one consent form is shown, and it is the one that belongs to the network serving you. It appears at first launch, before any ad SDK starts and before any ad is requested where the law requires it. The iOS tracking question follows it.</p>
   <p><strong>EEA, UK and Switzerland.</strong> You are asked for your consent before ads are served, and you can allow or refuse personalised ads. You can still use the whole app if you refuse. Your answer is stored on your device and can be changed at any time.</p>
   <p><strong>US states.</strong> Residents of states with a privacy law, such as California, Colorado, Connecticut and Virginia, can opt out of the sale or sharing of their data for targeted advertising. The consent tool offers this choice where it applies to you, and you can change it later.</p>
   <p><strong>How to change your choice.</strong> Open Settings in CaratCrush and tap the "Privacy Settings" row. It reopens the consent form of the current ad network (Stack Consent Manager or Google UMP), or this policy where no form applies.</p>
