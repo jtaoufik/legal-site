@@ -24,7 +24,6 @@
 <style>
 @font-face{font-family:ImpactAR;src:url(./barlow-condensed-latin-800-italic.woff2);font-display:swap}
 @font-face{font-family:Cond;src:url(./barlow-condensed-latin-700-normal.woff2);font-display:swap}
-@font-face{font-family:Mono;src:url(./ibm-plex-mono-latin-600-normal.woff2);font-display:swap}
 :root{color-scheme:dark;--base:#07131c;--fg:#f1faf9;--mint:#68ffd3;--orange:#ff8146;--low:#b4c6cf;--line:#29414d;--pad:clamp(20px,5.6vw,94px)}
 *{box-sizing:border-box}
 body{margin:0;color:var(--fg);background:var(--base);font:17px/1.6 system-ui,sans-serif}
@@ -36,10 +35,10 @@ a{color:inherit;text-decoration:none}
 a:hover,summary:hover{color:var(--mint)}
 a:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid var(--orange);outline-offset:6px}
 img,video{display:block;width:100%;height:auto}
-.logo{width:227px;margin-left:-5px}
+.logo{width:227px;margin-left:-5px;display:flex;align-items:center;min-height:44px}
 h1,h2,h3,p,figure,dl,dd{margin:0}
 p,dd{color:var(--low)}
-small,.kicker,figcaption,.step{font:13px/1.6 Mono;letter-spacing:.09em;text-transform:uppercase}
+small,.kicker,figcaption,.step{font:14px/1.6 Cond;letter-spacing:.14em;text-transform:uppercase}
 .kicker,.step{color:var(--mint)}
 .kicker{display:flex;align-items:center;gap:13px}
 .kicker:before{content:"";width:28px;height:4px;background:var(--orange);transform:skew(-22deg)}
@@ -91,7 +90,7 @@ footer a+a{margin-left:22px}
 nav a,footer a,summary{display:inline-flex;align-items:center;min-height:44px}
 summary{display:list-item;padding:8px 0}
 nav,footer{font-size:16px}
-.kicker,figcaption,footer small{font-size:12px}
+.kicker,figcaption,footer small{font-size:14px}
 #gameplay{scroll-margin:32px}
 </style>
 </head>
