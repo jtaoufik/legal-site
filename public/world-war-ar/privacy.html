@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <link rel="canonical" href="https://privacy.taoufikjabbari.dev/world-war-ar/privacy.html">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="How World War AR uses your camera, local network and on-device game progress.">
+<meta name="description" content="How World War AR handles camera access, local play, optional profiles and crash reports. Learn how to delete your profile on your phone.">
 <title>World War AR | Privacy policy</title>
 <style>
 :root{color-scheme:dark}
@@ -38,10 +38,17 @@ header a,footer a{display:inline-flex;align-items:center;min-height:44px}
  <h2>What other phones can see</h2>
  <p>The host advertises a room code on the local network so other phones can find the game. Connected phones exchange a generated call sign, relative position and aim, team, readiness, equipment, actions, health and match statistics. This lets the host check shots and send each player the current score and standings.</p>
  <p>Nearby devices can discover the room on the network. The code identifies the room. It does not authenticate players or encrypt messages. Use a trusted private network and play only with people you know. The game keeps room state in memory while connected and discards it when you leave the room. It does not upload match positions to a game server.</p>
- <h2>Progress on your phone</h2>
- <p>The game keeps your generated call sign, experience points, selected mode, loadout and sound preference on your phone between sessions. To remove the local copy, delete the app on iPhone or clear its storage on Android. Closing the game ends the local connection. You can turn off Camera access in system settings, and on iPhone you can also turn off Local Network access.</p>
+ <h2>Guest play and optional profiles</h2>
+ <p>Every time you restart the app, you start as a guest. To use a separate profile on this phone, tap your call sign and choose Sign in with Apple on iPhone or Sign in with Google on Android. Apple or Google handles sign-in. The game does not request your name or email address.</p>
+ <p>The game uses a hash of the identifier from your sign-in provider to keep each profile’s generated call sign, experience points (XP), mode, loadout and sound preference separate on this phone. There is no account on a game server and no cloud sync. Signing in on another phone does not transfer your progress.</p>
+ <h2 id="delete-local-profile">Delete a local profile</h2>
+ <p>Open the profile you want to remove. Tap your call sign, then <strong>Delete local profile</strong> and confirm. This removes that profile’s saved progress and settings from this phone. Your Apple or Google account is unaffected. Choose <strong>Sign out</strong> to return to guest play and keep your saved profile.</p>
+ <p>To remove all local game data, delete the app on iPhone or clear its storage on Android. Closing the game ends the local connection. You can turn off Camera access in system settings, and on iPhone you can also turn off Local Network access.</p>
  <h2>Platform services</h2>
  <p>On iPhone, World War AR uses Apple’s ARKit for motion tracking. On Android, the game uses <a href="https://play.google.com/store/apps/details?id=com.google.ar.core">Google Play Services for AR</a>, also known as ARCore. Google provides that service under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. World War AR uses local tracking without Cloud Anchors or the Geospatial API.</p>
+ <h2>Crash reports</h2>
+ <p>Only regular App Store and Google Play releases use Firebase Crashlytics to help us find and fix crashes. Google processes installation identifiers and diagnostics such as stack traces, app and system versions, device model and session information. The game does not send camera images, player profiles, room codes, positions or match results to Crashlytics.</p>
+ <p>Firebase keeps crash stack traces and associated identifiers for 90 days before starting deletion from live and backup systems. See <a href="https://firebase.google.com/support/privacy">Firebase’s data handling and retention policy</a>. World War AR does not use analytics, show ads or take payments.</p>
  <h2>Support and privacy requests</h2>
  <p>If you email us, we receive your address and what you choose to send. We use that information to respond to your request and keep it for as long as needed to resolve it or meet legal obligations. Please avoid sending images of other players or your room code.</p>
  <p>For questions, access or deletion requests, email <a href="mailto:taoufik.leon.jabbari@gmail.com?subject=World%20War%20AR%20privacy">taoufik.leon.jabbari@gmail.com</a>. We cannot retrieve or erase information that exists only on your phone. You can remove it using the steps above.</p>
