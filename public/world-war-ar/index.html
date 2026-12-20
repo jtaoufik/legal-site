@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World War AR | AR Laser Tag With Friends on iPhone &amp; Android</title>
+<meta name="description" content="Turn your room into an AR laser tag arena. Play a 1v1 duel or team up with friends on the same Wi-Fi. Watch World War AR gameplay and learn how to join.">
+<link rel="canonical" href="https://privacy.taoufikjabbari.dev/world-war-ar/">
+<link rel="icon" href="./icon.png" type="image/png">
+<meta name="theme-color" content="#07131c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="World War AR | Play AR laser tag with friends">
+<meta property="og:description" content="Two phones and one room are enough for a duel. Watch the gameplay preview and see how to get a team together.">
+<meta property="og:url" content="https://privacy.taoufikjabbari.dev/world-war-ar/">
+<meta property="og:image" content="https://privacy.taoufikjabbari.dev/world-war-ar/share.jpg">
+<meta property="og:image:alt" content="World War AR preview showing a virtual shield and blaster on a phone in a living room.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://privacy.taoufikjabbari.dev/world-war-ar/share.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],"name":"World War AR","url":"https://privacy.taoufikjabbari.dev/world-war-ar/","image":"https://privacy.taoufikjabbari.dev/world-war-ar/arena-life.jpg","applicationCategory":"GameApplication","operatingSystem":["iOS","Android"],"gamePlatform":["iPhone","Android"],"inLanguage":"en","description":"An augmented reality laser tag game for friends on local Wi-Fi. Play a 1v1 duel, join teams or practice offline against a drone."}
+</script>
+<style>
+@font-face{font-family:ImpactAR;src:url(./barlow-condensed-latin-800-italic.woff2);font-display:swap}
+@font-face{font-family:Cond;src:url(./barlow-condensed-latin-700-normal.woff2);font-display:swap}
+@font-face{font-family:Mono;src:url(./ibm-plex-mono-latin-600-normal.woff2);font-display:swap}
+:root{color-scheme:dark;--base:#07131c;--fg:#f1faf9;--mint:#68ffd3;--orange:#ff8146;--low:#b4c6cf;--line:#29414d;--pad:clamp(20px,5.6vw,94px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);background:var(--base);font:17px/1.6 system-ui,sans-serif}
+header,footer,.wrap{margin:auto;max-width:1640px;padding-inline:var(--pad)}
+header,footer,nav,.actions{display:flex;align-items:center;justify-content:space-between;gap:22px}
+header{height:92px;border-bottom:1px solid var(--line)}
+nav{gap:36px;font:18px Cond;letter-spacing:.035em;text-transform:uppercase}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:var(--mint)}
+a:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid var(--orange);outline-offset:6px}
+img,video{display:block;width:100%;height:auto}
+.logo{width:227px;margin-left:-5px}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+p,dd{color:var(--low)}
+small,.kicker,figcaption,.step{font:13px/1.6 Mono;letter-spacing:.09em;text-transform:uppercase}
+.kicker,.step{color:var(--mint)}
+.kicker{display:flex;align-items:center;gap:13px}
+.kicker:before{content:"";width:28px;height:4px;background:var(--orange);transform:skew(-22deg)}
+h1,h2{font:clamp(67px,7vw,119px)/.91 ImpactAR;letter-spacing:-.012em;text-transform:uppercase;margin:22px 0 25px}
+h1 span,h2 span{color:var(--mint)}
+h2{font-size:clamp(48px,4.7vw,82px);margin-top:15px}
+h3,dt{font:29px/1.15 Cond;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:42% 58%;align-items:center;padding-block:clamp(54px,6.6vw,104px)}
+.hero figure{position:relative;isolation:isolate}
+.hero figure:before{content:"";position:absolute;inset:-1rem -1rem 1rem 1rem;border:1px solid #65ffd34a;z-index:-1}
+.hero figure:after{content:"";position:absolute;bottom:-7px;right:22px;width:78px;height:14px;background:repeating-linear-gradient(116deg,var(--orange) 0 6px,transparent 6px 12px)}
+.hero p{max-width:39ch;width:90%}
+.actions{justify-content:flex-start;flex-wrap:wrap;margin-top:30px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:15px;background:var(--mint);color:var(--base);font:21px Cond;padding:16px 27px;text-transform:uppercase;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+.cta:before{content:'';border-block:7px solid transparent;border-left:11px solid currentColor}
+.cta:hover,.cta:focus-visible{background:var(--fg);color:var(--base)}
+.cta:focus-visible{box-shadow:inset 0 0 0 4px var(--orange)}
+.stage{background:#0d202c;border-block:1px solid var(--line)}
+section[id]{scroll-margin-top:15px}
+.steps{padding-block:53px 60px;display:grid;grid-template-columns:.94fr 1fr 1fr 1fr;gap:4%}
+.steps h2{margin:0;font-size:clamp(46px,4vw,70px)}
+.steps h3{margin:10px 0}
+.steps p,dd{font-size:16px}
+.game{display:grid;grid-template-columns:1.28fr 1fr;gap:7%;align-items:center;padding-block:clamp(65px,8vw,117px)}
+video{background:#050a11;aspect-ratio:16/9}
+figcaption{font-size:11px;color:var(--low);margin-top:12px}
+dl>div{border-top:1px solid var(--line);padding-block:16px}
+dd{margin-top:5px}
+.arsenal{max-width:1040px;margin:auto}
+.faq{display:grid;grid-template-columns:.82fr 1.18fr;gap:6%;padding-block:80px}
+details{border-block-start:1px solid var(--line);padding:19px 0}
+summary{cursor:pointer;font:24px/1.2 Cond}
+details p{padding:10px 0 0;font-size:16px}
+footer{padding-block:27px;border-top:1px solid var(--line);font-size:15px;color:var(--low);flex-wrap:wrap}
+footer a{text-decoration:underline;text-underline-offset:4px}
+footer a+a{margin-left:22px}
+@media(min-width:901px) and (max-width:1140px){h1{font-size:6.65vw}.hero p{font-size:16px}.steps{grid-template-columns:1fr 1fr 1fr}.steps h2{grid-column:1/-1;margin-bottom:12px}.steps h2 br{display:none}.steps{row-gap:24px}}
+@media(max-width:900px){
+ header{height:76px}.logo{width:188px}nav{gap:20px;font-size:16px}
+ .hero,.steps,.game,.faq{grid-template-columns:1fr;gap:32px}
+ .hero{padding-block:40px 49px}.hero p{width:100%;max-width:52ch}.hero figure:before{inset:-7px -7px 7px 7px}
+ h1{font-size:clamp(53px,14.4vw,92px);margin:14px 0 18px}.hero p{font-size:16px}
+ .actions{margin-top:22px}.cta{font-size:18px;padding:14px 22px}
+ .steps,.game,.faq{padding-block:45px}.steps h2 br{display:none}.steps h3{margin:0 0 6px}.step{float:left;width:42px}
+ .steps article{border-top:1px solid var(--line);padding-top:18px}.steps article p{padding-left:42px}
+ .game figure{order:2}.faq h2{margin-bottom:0}.kicker{font-size:11px}footer{gap:16px}footer small{font-size:11px}
+}
+@media(max-width:610px){nav a:not(:last-child){display:none}.logo{width:173px}.steps{gap:21px}}
+nav a,footer a,summary{display:inline-flex;align-items:center;min-height:44px}
+summary{display:list-item;padding:8px 0}
+nav,footer{font-size:16px}
+.kicker,figcaption,footer small{font-size:12px}
+#gameplay{scroll-margin:32px}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#top"><img src="./wordmark.svg" width="2000" height="400" alt="World War AR"></a>
+<nav aria-label="Main"><a href="#join">How to play</a><a href="#modes">Game modes</a><a href="./support.html">Support</a></nav></header>
+<main>
+<section class="wrap hero">
+ <div><div class="kicker">iPhone &amp; Android preview</div>
+ <h1>AR laser tag<br><span>with friends</span></h1>
+ <p>In World War AR, your phone turns the room into an arena. Challenge a friend to a 1v1 duel or split into teams on the same private Wi-Fi.</p>
+ <div class="actions"><a class="cta" href="#gameplay">Watch gameplay</a></div></div>
+ <figure><img src="./arena-life.jpg" width="1536" height="1024" fetchpriority="high" alt="Simulated AR preview of a friend playing across the room, with the World War AR shield, score and blaster visible on a phone."></figure>
+</section>
+<div class="stage"><section id="join" class="wrap steps" aria-label="How to play">
+ <h2>Start <br><span>a duel</span></h2>
+ <article><span class="step">01</span><h3>Host a game</h3><p>Connect both phones to the same private Wi-Fi. The host chooses the game mode and creates a room.</p></article>
+ <article><span class="step">02</span><h3>Invite a friend</h3><p>Scan the QR code, pick a nearby room or enter the host’s five-digit code.</p></article>
+ <article><span class="step">03</span><h3>Line up your phones</h3><p>Take turns aligning from the same spot, height and direction. Move apart, tap Ready and let the host start.</p></article>
+</section></div>
+<section class="wrap game">
+ <figure id="gameplay"><video poster="./preview-poster.jpg" controls playsinline preload="metadata" width="1280" height="720" aria-label="World War AR gameplay preview" src="./World-War-AR-shooting.mp4"></video>
+ <figcaption>Simulated AR footage · Game sounds only</figcaption></figure>
+ <div id="modes"><div class="kicker">Game modes</div><h2>Pick the <span>rules</span></h2>
+ <dl><div><dt>Gun Game</dt><dd>Each tag unlocks your next blaster. Score with the fifth, the Osprey, to win.</dd></div>
+ <div><dt>Pistols Only</dt><dd>Everyone starts with the Kestrel. The first team to 20 tags wins.</dd></div>
+ <div><dt>Free Choice</dt><dd>Choose from five blasters and put your favorite to the test. Compare hits, tags and rankings after the round.</dd></div></dl></div>
+</section>
+<figure class="wrap arsenal"><img src="./lineup.webp" width="1920" height="1080" loading="lazy" alt="The five World War AR blasters in Gun Game order, Kestrel, Wasp, Falcon, Condor and Osprey."></figure>
+<section class="wrap faq" id="questions"><div><div class="kicker">Player guide</div><h2>Before <span>you play</span></h2></div>
+<div>
+ <details open><summary>Which phones support World War AR?</summary><p>Nearby matches need an ARKit-compatible iPhone or an Android phone with Google Play Services for AR. Each player needs their own phone, a camera and local network access.</p></details>
+ <details><summary>What happens when my screen goes red?</summary><p>Stop moving. Wait for the countdown, then return to the round with full health and a brief shield. Play in a clear, private space. The game cannot detect walls or obstacles.</p></details>
+ <details><summary>Can I practice alone?</summary><p>Yes. The Practice Range gives you a 60-second offline round against a drone. Drag to aim and hold Fire to tag it. You can train without camera access.</p></details>
+ <details><summary>Where can I get the game?</summary><p>World War AR is in development for iPhone and Android. This preview shows how the game works. Store links will appear here after release.</p></details>
+</div></section>
+</main>
+<footer><small>© 2026 World War AR</small><div><a href="./support.html">Player support</a><a href="./privacy.html">Privacy policy</a></div></footer>
+</body></html>

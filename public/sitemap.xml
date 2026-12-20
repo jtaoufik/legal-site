@@ -47,4 +47,7 @@
   <url><loc>https://privacy.taoufikjabbari.dev/nightfall-squad/privacy</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://privacy.taoufikjabbari.dev/nightfall-squad/terms</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://privacy.taoufikjabbari.dev/nightfall-squad/support</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://privacy.taoufikjabbari.dev/world-war-ar/</loc></url>
+  <url><loc>https://privacy.taoufikjabbari.dev/world-war-ar/support.html</loc></url>
+  <url><loc>https://privacy.taoufikjabbari.dev/world-war-ar/privacy.html</loc></url>
 </urlset>
