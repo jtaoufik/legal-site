@@ -9,20 +9,20 @@
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:#08151f;color:#f3f9f8;font:1.05rem/1.72 system-ui,sans-serif}
+body{margin:0;background:#080504;color:#f8ecdf;font:1.05rem/1.72 system-ui,sans-serif}
 header,main,footer{width:min(46rem,89%);margin:auto}
-header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.2rem 0;font-size:.92rem;border-bottom:1px solid #314652}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.2rem 0;font-size:.92rem;border-bottom:1px solid #3a2416}
 header strong{font-weight:900;letter-spacing:-.03em}
-footer{margin:3rem auto 1rem;border-top:1px solid #314652;border-bottom:none;color:#bad0d4}
-a{color:#73ffcf;text-underline-offset:.2em;overflow-wrap:anywhere}
-a:focus-visible{outline:3px solid #ff9859;outline-offset:4px}
+footer{margin:3rem auto 1rem;border-top:1px solid #3a2416;border-bottom:none;color:#b39c8b}
+a{color:#ffd08a;text-underline-offset:.2em;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #ff7a1a;outline-offset:4px}
 h1,h2{line-height:1.1;letter-spacing:-.045em;margin-bottom:.75rem}
 h1{font-size:clamp(2.7rem,8vw,4.5rem);margin-top:3.7rem}
 h2{font-size:1.55rem;margin-top:2rem}
-p{color:#c6d9dc;margin:.6rem 0 1.2rem}
-strong{color:#f3f9f8}
-time{display:block;font:700 .8rem/1.5 ui-monospace,monospace;text-transform:uppercase;color:#73ffcf;letter-spacing:.07em;margin-bottom:1.8rem}
-.intro{padding:1.2rem 1.4rem;border-left:3px solid #73ffcf;background:#0e202b;color:#f3f9f8}
+p{color:#d9c6b6;margin:.6rem 0 1.2rem}
+strong{color:#f8ecdf}
+time{display:block;font:700 .8rem/1.5 ui-monospace,monospace;text-transform:uppercase;color:#ffd08a;letter-spacing:.07em;margin-bottom:1.8rem}
+.intro{padding:1.2rem 1.4rem;border-left:3px solid #ffd08a;background:#170d08;color:#f8ecdf}
 header a,footer a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
@@ -30,37 +30,33 @@ header a,footer a{display:inline-flex;align-items:center;min-height:44px}
 <header><strong>WORLD WAR AR</strong><a href="./support.html">Player support</a></header>
 <main>
  <h1>Privacy policy</h1>
- <time datetime="2026-12-25">Updated December 25, 2026</time>
- <p class="intro">Every round requires camera access, including the solo Practice Range. Your camera footage stays on your phone. In nearby matches, the game shares relative positions, a simple map of the room and match information with the other players over Wi-Fi.</p>
- <p>Taoufik Jabbari provides World War AR. This policy explains how the game handles information and how to reach us. Playing needs a sign-in with Apple on iPhone or with Google on Android. There is no account on a game server.</p>
+ <time datetime="2026-12-25">Updated December 25, 2026, for version 26.0.0</time>
+ <p class="intro">World War AR finds the people in front of your camera and lets you play against them. It works out who is in view on your phone. Camera pictures are never sent to us.</p>
+ <p>Taoufik Jabbari provides World War AR. This policy explains how the game handles information and how to reach us. You can play as a guest. There is no account on a game server.</p>
  <h2>Camera and movement</h2>
- <p>World War AR uses the rear camera and motion sensors to track your phone’s position and direction. Turning the phone moves your aim. In solo practice, the game aligns automatically and your tracking data stays on your phone. Virtual soldiers then use your real furniture as cover. A match between two players needs no shared map. In larger matches, players align their phones at a shared starting spot so everyone shares the same map.</p>
- <p>While you play, your phone measures the room: the floor, walls, furniture and distances around you. On iPhones without a depth sensor, a model inside the app estimates these distances from the camera image. The game also looks for the outline of any visible person and, in nearby matches on iPhone, for body points such as head, shoulders and hips. That way virtual soldiers can stand behind people, and shots only count on a player you can see. This shows where a person is, never who it is. Camera images, outlines, body points and measured distances stay on your phone in every mode. In Training the room map stays there too. In a match with more than two players, the phones share one room map: small blocks that say where something solid stands, such as a wall or a sofa. It goes only to the players in your match, over your Wi-Fi, and never to us. The game keeps all of this in memory and discards it when you leave. In a nearby match, a shot tells the room host only which player slot was in view, if any, and whether it hit the head. Play in private with willing participants and keep bystanders out of view.</p>
+ <p>Every way to play needs camera access. The game looks for the outline of a visible person and for body points such as head, shoulders and hips. This tells it where a person is, never who it is. It uses no facial recognition. Camera images, outlines and body points stay on your phone in every mode. The game keeps them in memory only for the moment it needs them.</p>
+ <p>In <strong>Friends</strong>, your phone also remembers the colors of the clothes of the player you face, so that a bystander does not count as a hit. These colors stay in the memory of your phone and are discarded when you leave the room.</p>
+ <p>In <strong>Sentry</strong>, the phone stands on a shelf and uses its front camera. When it catches you, it takes a picture, three at most in a run. You see the pictures at the end of the run. They are only in the memory of your phone and disappear with the next run or when you close the game. A picture leaves the game only if you tap it and save or send it yourself.</p>
+ <p>Motion sensors tell the game whether the phone is moving or standing still, and how the weapon swings. The game does not need your location, does not record video or sound, and does not measure your room.</p>
+ <h2>What other phones receive</h2>
+ <p>In Friends, the phones talk directly to each other over your Wi-Fi or hotspot. The phone that opens the room announces a room code there, so that other phones find it. The connected phones exchange a player name made up by the game, the weapons a player owns, that a rival is in view, shots, hits, how large the rival appeared in the picture, life, the chosen weapon and the score. They never exchange pictures. Nothing of this reaches a server of ours. The game forgets the room when you leave it.</p>
+ <p>The code identifies the room. It does not encrypt messages. Play in a private network and only with people you know. Hunt and Sentry use no network at all.</p>
  <h2>Play safely</h2>
- <p>Play in a well-lit, flat and private space, away from stairs, traffic, water and breakable objects. Stay at least one meter from other players. Walk slowly and stop when the screen turns red or hides the camera view. The game cannot warn you about every hazard.</p>
- <p>World War AR does not save pictures, record video or use facial recognition. It does not need your GPS location. If you turn off camera access, you can still browse the menus, but a round can’t start until you allow access again.</p>
- <h2>What other phones can see</h2>
- <p>The host advertises a room code on the local network so other phones can find the game. Connected phones exchange a generated call sign, relative position and aim, the shared room map, team, readiness, equipment, actions, health and match statistics. This lets the host check shots and send each player the current score and standings.</p>
- <p>Nearby devices can discover the room on the network. The code identifies the room. It does not authenticate players or encrypt messages. Use a trusted private network and play only with people you know. The game keeps room state in memory while connected and discards it when you leave the room. It does not upload match positions to a game server.</p>
+ <p>World War AR is for adults. Play indoors, in a well-lit room with a clear floor, away from stairs, glass and pets. Everyone in view must have agreed to play. Look at the room and not only at the screen. The game cannot warn you about every hazard.</p>
  <h2>Sign-in and your profile</h2>
- <p>You sign in once, using Sign in with Apple on iPhone or Sign in with Google on Android, and stay signed in on this phone until you sign out. Apple or Google handles sign-in. On iPhone the game asks for neither your name nor your email address. Google’s response may include a name or email address. The game does not save either in your profile or share them with other players.</p>
- <p>The game keeps the identifier from your sign-in provider on this phone, on iPhone in the keychain and on Android as a hash. It uses a hash of it to keep each profile’s generated call sign, experience points (XP), mode, match size, loadout and sound preference separate on this phone. There is no account on a game server and no cloud sync. Signing in on another phone does not transfer your progress.</p>
+ <p>Sign-in is optional. It keeps your progress apart from that of other people who use the same phone. Sign in with Apple is available on iPhone and Sign in with Google on Android. On iPhone the game asks for neither your name nor your email address. Google’s response may include a name or email address. The game does not save either and does not share them with other players.</p>
+ <p>The game keeps the identifier from your sign-in provider on this phone, on iPhone in the keychain and on Android as a hash. Your made-up player name, points, weapons, best results and settings are also stored only on this phone. There is no cloud sync. Signing in on another phone does not transfer your progress.</p>
  <h2 id="delete-local-profile">Delete a local profile</h2>
- <p>Open the profile you want to remove. Tap your call sign, then <strong>Delete local profile</strong> and confirm. This removes that profile’s saved progress and settings from this phone. Your Apple or Google account is unaffected. It also signs you out. Choose <strong>Sign out</strong> to leave and keep your saved profile.</p>
- <p>To remove all local game data, delete the app on iPhone or clear its storage on Android. Closing the game ends the local connection. You can turn off Camera access in system settings, and on iPhone you can also turn off Local Network access.</p>
- <h2>Platform services</h2>
- <p>On iPhone, World War AR uses Apple’s ARKit for motion tracking. On Android, the game uses <a href="https://play.google.com/store/apps/details?id=com.google.ar.core">Google Play Services for AR</a>, also known as ARCore. Google provides that service under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. World War AR uses local tracking without Cloud Anchors or the Geospatial API.</p>
+ <p>Open <strong>Settings</strong>, tap <strong>Delete profile</strong> and confirm. This removes the saved progress and settings of that profile from this phone and signs you out. Your Apple or Google account is unaffected. <strong>Sign out</strong> leaves the profile saved. To remove everything, including the progress of a guest, delete the app.</p>
  <h2 id="game-analytics">Optional game analytics</h2>
- <p>Firebase Analytics is <strong>off by default</strong>. It is available only in supported versions installed from the App Store or Google Play. You can play every mode with analytics off.</p>
- <p>On the home screen, tap the <strong>Settings</strong> icon. Above <strong>Privacy & support</strong>, find <strong>Game analytics</strong>. Choose <strong>On</strong> to opt in or <strong>Off</strong> to withdraw consent. This choice applies to all profiles on this device. Turning it off stops future collection. It does not erase data previously sent to Google.</p>
- <p>If you opt in, we use Google Analytics for Firebase to understand how the game is used and where players stop. The game sends these events: matches started, finished, left or replayed, screens opened, whether the camera found the floor of your room, leaving the app, and the moment the store's rating prompt is requested. They carry only fixed words, such as the name of a screen or the result of a match, whole seconds and a count of your visits. They never contain camera images, the map of your room, positions, your call sign or your profile.</p>
- <p>Google’s software also collects <a href="https://support.google.com/analytics/answer/9234069">automatic events</a> such as session starts and time spent in the app. It processes app instance and session identifiers, device and app details, and may infer an approximate location from the IP address. These identifiers can link activity on the same installation. See <a href="https://support.google.com/analytics/answer/6004245">how Google Analytics handles data</a>.</p>
- <p>We do not use analytics for ad tracking. The game sends no camera images, position or aim data, names, profiles, room codes or scores to Analytics. About a match it sends only whether you won, lost, drew or stopped, why it ended early if it did, and how long it took. Your choice does not affect crash reporting.</p>
+ <p>Game analytics is <strong>off by default</strong>. It is available only in supported versions installed from the App Store or Google Play. You can play everything with it off. Open <strong>Settings</strong> and find <strong>Game statistics</strong>. Choose <strong>On</strong> to opt in or <strong>Off</strong> to withdraw consent. This choice applies to all profiles on this device. Turning it off stops future collection. It does not erase data previously sent to Google.</p>
+ <p>If you opt in, we use Google Analytics for Firebase to understand how the game is used and where players stop. The game sends these events: screens opened, the first try finished, a room joined, a match started or finished, a Hunt or Sentry run started or finished, leaving the app, and the moment the store’s rating prompt is requested. They carry only fixed words, such as the name of a screen or whether you won, whole seconds and a count of your visits. They never contain camera images, body points, names, room codes or your profile.</p>
+ <p>Google’s software also collects <a href="https://support.google.com/analytics/answer/9234069">automatic events</a> such as session starts and time spent in the app. It processes app instance and session identifiers, device and app details, and may infer an approximate location from the IP address. These identifiers can link activity on the same installation. See <a href="https://support.google.com/analytics/answer/6004245">how Google Analytics handles data</a>. We do not use analytics for ad tracking. Your choice does not affect crash reporting.</p>
  <h2>Crash reports</h2>
- <p>Only regular App Store and Google Play releases use Firebase Crashlytics to help us find and fix crashes. Google processes installation identifiers and diagnostics such as stack traces, app and system versions, device model and session information. The game does not send camera images, player profiles, room codes, positions or match results to Crashlytics.</p>
+ <p>Only regular App Store and Google Play releases use Firebase Crashlytics to help us find and fix crashes. Google processes installation identifiers and diagnostics such as stack traces, app and system versions, device model and session information. The game does not send camera images, player profiles, room codes or match results to Crashlytics.</p>
  <p>Firebase keeps crash stack traces and associated identifiers for 90 days before starting deletion from live and backup systems. See <a href="https://firebase.google.com/support/privacy">Firebase’s data handling and retention policy</a>. World War AR does not show ads or take payments.</p>
  <h2>Support and privacy requests</h2>
- <p>If you email us, we receive your address and what you choose to send. We use that information to respond to your request and keep it for as long as needed to resolve it or meet legal obligations. Please avoid sending images of other players or your room code.</p>
+ <p>If you email us, we receive your address and what you choose to send. We use that information to respond to your request and keep it for as long as needed to resolve it or meet legal obligations. Please do not send pictures of other people or your room code.</p>
  <p>For questions, access or deletion requests, email <a href="mailto:taoufik.leon.jabbari@gmail.com?subject=World%20War%20AR%20privacy">taoufik.leon.jabbari@gmail.com</a>. We cannot retrieve or erase information that exists only on your phone. You can remove it using the steps above.</p>
 </main>
 <footer><span>© 2026 Taoufik Jabbari</span><a href="./support.html">Player support</a></footer>
