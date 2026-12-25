@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="World War AR"><title>World War AR</title><g fill="none" stroke="#63ffd2" stroke-width="28">
-<path d="M217 314A360 360 0 0 1 807 314M217 710A360 360 0 0 0 807 710"/>
-<path d="M512 102V234M512 790V922M90 512H200M824 512H934"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="World War AR"><title>World War AR</title><g fill="none" stroke="#ff7a1a" stroke-width="76">
+<path d="M512 152A360 360 0 0 1 512 872A360 360 0 0 1 512 152Z"/>
+<path d="M512 60V340M512 684V964M60 512H340M684 512H964"/>
 </g>
-<path fill="#f2fffc" d="M119 352H251L365 573L437 431L498 556L415 721H315ZM905 352H773L659 573L586 431L525 556L609 721H709Z"/>
-<path fill="#ff7439" d="M512 277L584 349L512 421L440 349Z"/>
+<path fill="#ff1f12" d="M512 424A88 88 0 0 1 512 600A88 88 0 0 1 512 424Z"/>
 </svg>
