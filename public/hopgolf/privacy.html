@@ -26,35 +26,38 @@
 <div class="wrap">
 <div class="crumb"><a href="/">Apps</a> · <a href="/hopgolf/">HopGolf</a> · Privacy</div>
 <h1>Privacy Policy</h1>
-<p class="updated">Effective 20 December 2026</p>
+<p class="updated">Effective December 25, 2026</p>
 <p>HopGolf (the "App") is a game for a general audience, published by Taoufik Jabbari ("we", "us"). This page explains what the App uses, why, who receives it and the choices you have.</p>
-<div class="callout"><strong>Quick summary:</strong> You can play without signing in or giving us your name or email. The server links play history and purchases to a random guest ID. HopGolf does not request GPS access. Ad networks may estimate your approximate location from your IP address. Free players never see an ad before a game; from their second game of a session, a short video may play when the results appear. HopGolf Pass subscribers see no ads. Purchases go through Apple.</div>
+<div class="callout"><strong>Quick summary:</strong> You can play as a guest, without giving us your name or email, or sign in with Apple or Google to keep your progress. The server links play history and purchases to your account number. HopGolf does not request GPS access. Ad networks may estimate your approximate location from your IP address. Free players never see an ad before a game; from their second game of a session, a short video may play when the results appear. HopGolf Pass subscribers on iPhone and players who bought Remove ads on Android see no ads. Purchases go through Apple or Google.</div>
 <h2>1. What the App uses</h2>
 <ul>
-<li><strong>Guest identity:</strong> online play uses a random guest credential issued by our server. Your iPhone keeps it in its Keychain; the server stores only its hash.</li>
-<li><strong>Play data:</strong> to run the shared range, the server keeps your bay and session status, your place in the line, shots, scores, coin balances, clothing and play history.</li>
-<li><strong>Purchases:</strong> Apple handles payment; we never see your card. The App sends the signed Apple transaction to our server so it can add coins or recognise your HopGolf Pass.</li>
-<li><strong>Advertising:</strong> free players never see an ad before or during a game. The first game of each session has no ad; after later games a short video may play when the results appear. Ads are served by Google AdMob or by Appodeal and its partner networks, one at a time, as chosen by our server. They receive device and usage data such as the device model, IP address, ad interactions and, only if you allow tracking, the advertising identifier (IDFA). Networks may use your IP address to estimate your region and use ad interactions and performance data to deliver and measure ads. Before any ad is requested the App asks for consent where the law requires it and shows Apple's App Tracking Transparency prompt. If you decline, the game works the same and ads are not personalised. HopGolf Pass subscribers get no ads.</li>
-<li><strong>Crashes:</strong> Google Firebase Crashlytics receives crash diagnostics (device model, system version, the code that failed).</li>
-<li><strong>Notifications:</strong> if you allow notifications, the App may store a push token with your guest identity only to tell you that a bay you waited for is free. You can turn notifications off in iOS Settings.</li>
+<li><strong>Account:</strong> you play as a guest or sign in with Apple or Google. Google Firebase Authentication keeps an account number and, if you sign in, the identifier of your Apple or Google account and the email address that Apple or Google passes on. We do not ask for your real name. Your phone keeps the key to your player; our server stores only its hash.</li>
+<li><strong>Player name and country:</strong> the game makes up a player name for you. You can choose another one and a country.</li>
+<li><strong>Play data:</strong> to run the shared range, the server keeps your bay and session status, your place in the line, shots, scores, best visits, coin balances, clothing, play history, and the players you blocked or reported.</li>
+<li><strong>Purchases:</strong> Apple or Google handles payment; we never see your card. The App sends the signed transaction to our server so it can add what you bought.</li>
+<li><strong>Advertising:</strong> free players never see an ad before or during a game. The first three balls and the first game of each session have no ad; after later games a short video may play when the results appear. Ads are served by Google AdMob. It receives device and usage data such as the device model, IP address, ad interactions and, only if you allow it, the advertising identifier. Google may use your IP address to estimate your region and use ad interactions and performance data to deliver and measure ads. The App asks for consent where the law requires it before any ad is requested; on iPhone it also shows Apple's App Tracking Transparency prompt. If you decline, the game works the same and ads are not personalised.</li>
+<li><strong>Usage statistics:</strong> Google Analytics for Firebase counts which pages are opened, when a game starts and ends, its length and its score. It uses a random number for this installation, not your name or email. Where the law requires consent, only after you agree.</li>
+<li><strong>Crashes:</strong> Google Firebase Crashlytics receives crash diagnostics (device model, system version, the code that failed). Where the law requires consent, only after you agree.</li>
+<li><strong>Notifications:</strong> only if you allow them. Reminders are made on your phone. For a message when a bay is free for you and, once a week, your place in the ranking, our server keeps the notification address of your phone, your language, your time zone and the hour at which you usually play. Firebase Cloud Messaging and Apple deliver them.</li>
 <li><strong>Weather:</strong> range conditions come from the US National Weather Service for Sacramento, fetched by our server or by your device. The weather display uses Sacramento conditions wherever you play.</li>
 </ul>
 <h2>2. What other players see</h2>
-<p>While you are at a bay, other players at the range see your golfer, clothing and shots. The App shows no names, photos or voices and has no chat or microphone access.</p>
+<p>While you are at a bay, other players at the range see your golfer, clothing and shots. The rankings show your player name, the flag of your country if you chose one, and your points. There are no photos or voices, no chat and no microphone access. You can report or block a player.</p>
 <h2>3. Who receives it</h2>
 <ul>
 <li>Our server on Hetzner (Germany), which stores the play data above.</li>
-<li>Apple, for purchases.</li>
-<li>Google Firebase Crashlytics, under Google's terms.</li>
-<li>Google AdMob and Appodeal with its partner networks, when they serve ads, under their own privacy policies (<a href="https://policies.google.com/technologies/ads">Google Ads</a>, <a href="https://appodeal.com/privacy-policy/">Appodeal</a>).</li>
+<li>Apple or Google, for sign-in, purchases and the delivery of notifications.</li>
+<li>Google Firebase (Authentication, Cloud Messaging, Analytics, Crashlytics), under Google's terms.</li>
+<li>Google AdMob, when it serves ads, under its own privacy policy (<a href="https://policies.google.com/technologies/ads">Google Ads</a>).</li>
 </ul>
 <p>We do not sell your data.</p>
 <h2>4. How long we keep it</h2>
-<p>We keep online progress until you delete your guest account: open Settings, tap Delete account and data, then Delete. Backup copies expire within seven days. Server logs are kept only as long as needed to run and secure the service.</p>
+<p>We keep online progress until you delete your account: open Settings, tap Delete account and confirm, or follow <a href="/hopgolf/delete">this page</a>. The notification address goes when you turn notifications off, sign out or delete the account. Backup copies expire within seven days. Server logs are kept only as long as needed to run and secure the service.</p>
 <h2>5. Your choices</h2>
 <ul>
 <li>Reopen the ad consent form from Settings, and allow or refuse tracking in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
-<li>Delete your data in Settings at any time.</li>
+<li>Turn statistics and notifications off in Settings at any time.</li>
+<li>Delete your account in Settings at any time.</li>
 </ul>
 <p>Under the GDPR and similar laws you can access, correct or delete your data and object to its processing. Write to <a href="mailto:taoufik.leon.jabbari@gmail.com">taoufik.leon.jabbari@gmail.com</a>. You can also complain to your data protection authority.</p>
 <h2>6. Children</h2>
